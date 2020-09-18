@@ -1,11 +1,11 @@
 **Window Events**
 
-* [useOnlineStatus](use-online-status)
+* [useOnlineStatus](useOnlineStatus)
 
 **Document**
 
-* [useStyleSheets](use-style-sheets)
+* [useStyleSheets](useStyleSheets)
 
 **Utility**
 
-* [useRandomBetween](use-random-between)
+* [useRandomBetween](useRandomBetween)
