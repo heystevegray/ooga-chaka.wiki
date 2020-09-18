@@ -4,8 +4,8 @@
 
 **Document**
 
-[useStyleSheets](use-style-sheets)
+* [useStyleSheets](use-style-sheets)
 
 **Utility**
 
-[useRandomBetween](use-random-between)
+* [useRandomBetween](use-random-between)
